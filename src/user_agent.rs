@@ -20,7 +20,7 @@ const SAFARI_VERSION: &str = "60.5";
 const CHROME: &str = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 \
                       (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36";
 const FIREFOX: &str =
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0";
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0";
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Choice {
@@ -165,7 +165,7 @@ mod tests {
             Choice::Firefox
                 .value(WEBKIT)
                 .unwrap()
-                .ends_with("rv:160.0) Gecko/20100101 Firefox/160.0")
+                .ends_with("rv:162.0) Gecko/20100101 Firefox/162.0")
         );
     }
 }
