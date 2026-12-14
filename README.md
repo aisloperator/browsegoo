@@ -281,7 +281,10 @@ It then logs, to standard error:
 - Each tab's page loads, and once a second while scrolling, how many scroll
   events reached the window, how many came again, and the largest delta. A
   scroll event that keeps coming round again is dropped, and logged as
-  `dropped a scroll event that came round again` (see issue #40).
+  `dropped a scroll event that came round again` (see issue #40), and so is
+  one that GTK merged with an event that came round again, logged as
+  `dropped a scroll event merged from N with one that came round again` (see
+  issue #43).
 
 When the main thread, or a tab's script, has waited for 1000 ms, it captures
 the hang to `browsegoo-debug-hangs-<timestamp>.txt` in the current directory.
